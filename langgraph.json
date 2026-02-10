@@ -1,0 +1,7 @@
+{
+    "dependencies": ["."],
+    "graphs": {
+      "saudia_agent": "./src/saudia_agent.py:create_saudia_agent_dev"
+    },
+    "env": ".env"
+}
